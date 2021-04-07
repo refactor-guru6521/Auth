@@ -23,8 +23,7 @@
   "dependencies": {
     "@toruslabs/openlogin": "^0.4.0",
     "@toruslabs/openlogin-jrpc": "^0.4.0",
-    "@toruslabs/openlogin-utils": "^0.4.0",
-    "bn.js": "^5.2.0"
+    "@toruslabs/openlogin-utils": "^0.4.0"
   },
   "peerDependencies": {
     "@babel/runtime": "7.x"
