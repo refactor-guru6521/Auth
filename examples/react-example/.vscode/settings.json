@@ -1,25 +1,25 @@
 {
-    "editor.defaultFormatter": "dbaeumer.vscode-eslint",
-    "editor.formatOnSave": true,
-    "eslint.alwaysShowStatus": true,
-    "editor.codeActionsOnSave": {
-        "source.fixAll.eslint": true
-    },
     "eslint.options": {
         "env": {
             "browser": true,
             "es2021": true
         },
-        "extends": ["plugin:react/recommended", "airbnb"],
+        "extends": [
+            "plugin:react/recommended", 
+            "airbnb-typescript/base",    
+            "plugin:prettier/recommended",
+            "prettier"
+        ],
         "parser": "@typescript-eslint/parser",
         "parserOptions": {
-            "ecmaFeatures": {
-                "jsx": true
-            },
-            "ecmaVersion": 12,
-            "sourceType": "module"
+          "ecmaFeatures": {
+            "jsx": true,
+          },
+          "ecmaVersion": 12,
+          "sourceType": "module",
+          "project": ["./tsconfig.json"]
         },
-        "plugins": ["react", "@typescript-eslint"],
+        "plugins": ["prettier","react", "@typescript-eslint"],
         "settings": {
             "import/resolver": {
                 "node": {
