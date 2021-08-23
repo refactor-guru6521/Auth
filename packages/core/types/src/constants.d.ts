@@ -191,6 +191,7 @@ export declare const LOGIN_PROVIDER: {
     readonly WECHAT: "wechat";
     readonly EMAIL_PASSWORDLESS: "email_passwordless";
     readonly WEBAUTHN: "webauthn";
+    readonly JWT: "jwt";
 };
 /**
  * {@label loginProviderType}
