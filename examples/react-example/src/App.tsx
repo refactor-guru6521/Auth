@@ -5,14 +5,12 @@ import * as bs58 from "bs58";
 import { getED25519Key } from "@toruslabs/openlogin-ed25519";
 
 const YOUR_PROJECT_ID = "BOUSb58ft1liq2tSVGafkYohnNPgnl__vAlYSk3JnpfW281kApYsw30BG1-nGpmy8wK-gT3dHw2D_xRXpTEdDBE";
-
 const openlogin = new OpenLogin({
   // your clientId aka projectId , get it from https://developer.tor.us
   // clientId is not required for localhost, you can set it to any string
   // for development
   clientId: YOUR_PROJECT_ID,
-  network: "development",
-  _iframeUrl: "http://localhost:3000",
+  network: "testnet",
   // you can pass login config to modify default
   // login options in login modal, also you can pass
   // your own verifiers.
@@ -171,7 +169,6 @@ function App() {
                 <div>
                   <button onClick={printUserInfo}>Get User Info</button>
                   <button onClick={getEd25519Key}>Get Ed25519Key </button>
-
                   <div id="console" style={{ whiteSpace: "pre-line" }}>
                     <p style={{ whiteSpace: "pre-line" }} />
                   </div>
